@@ -1,0 +1,8 @@
+{
+  "label": "行政管理",
+  "position": 5,
+  "link": {
+    "type": "doc",
+    "id": "admin/index"
+  }
+}

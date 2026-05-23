@@ -1,0 +1,9 @@
+announcement:
+  label: Announcement
+  permalink: /announcement
+  description: Lab announcements
+
+meta:
+  label: Site
+  permalink: /meta
+  description: About this site

@@ -1,0 +1,8 @@
+{
+  "label": "儀器使用",
+  "position": 3,
+  "link": {
+    "type": "doc",
+    "id": "instruments/index"
+  }
+}

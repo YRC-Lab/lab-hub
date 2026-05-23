@@ -1,0 +1,8 @@
+{
+  "label": "Instruments",
+  "position": 3,
+  "link": {
+    "type": "doc",
+    "id": "instruments/index"
+  }
+}

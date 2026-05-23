@@ -1,0 +1,8 @@
+{
+  "label": "Lab Safety",
+  "position": 4,
+  "link": {
+    "type": "doc",
+    "id": "safety/index"
+  }
+}

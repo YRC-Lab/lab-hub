@@ -1,0 +1,8 @@
+{
+  "label": "實驗室安全",
+  "position": 4,
+  "link": {
+    "type": "doc",
+    "id": "safety/index"
+  }
+}

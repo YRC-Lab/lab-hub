@@ -1,0 +1,9 @@
+announcement:
+  label: 公告
+  permalink: /announcement
+  description: 實驗室公告
+
+meta:
+  label: 站務
+  permalink: /meta
+  description: 本站建置與維護相關
