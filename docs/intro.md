@@ -11,11 +11,11 @@ slug: /
 
 ## 快速導覽
 
-- **新生請先看**：[Onboarding 新生報到](/docs/onboarding/)
-- **SOP 標準作業**：[實驗操作 SOP](/docs/sop/)
-- **儀器使用**：[儀器使用指引](/docs/instruments/)
-- **安全規範**：[實驗室安全](/docs/safety/)
-- **實用工具**：[實驗室自製工具](/docs/tools/)
+- **新生請先看**：[Onboarding 新生報到](/docs/onboarding)
+- **SOP 標準作業**：[實驗操作 SOP](/docs/sop)
+- **儀器使用**：[儀器使用指引](/docs/instruments)
+- **安全規範**：[實驗室安全](/docs/safety)
+- **實用工具**：[實驗室自製工具](/docs/tools)
 
 ## 內部討論平台
 
