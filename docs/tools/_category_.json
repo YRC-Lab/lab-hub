@@ -1,0 +1,8 @@
+{
+  "label": "實用工具",
+  "position": 8,
+  "link": {
+    "type": "doc",
+    "id": "tools/index"
+  }
+}
