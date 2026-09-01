@@ -5,11 +5,22 @@ import {themes as prismThemes} from 'prism-react-renderer';
 const config = {
   title: 'YRC-Lab',
   tagline: '中原大學化學系 — 有機化學實驗室',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/favicon.png',
 
   future: {
     v4: true,
   },
+
+  headTags: [
+    {
+      tagName: 'link',
+      attributes: {rel: 'icon', type: 'image/svg+xml', href: '/lab-hub/img/favicon.svg'},
+    },
+    {
+      tagName: 'link',
+      attributes: {rel: 'apple-touch-icon', sizes: '180x180', href: '/lab-hub/img/apple-touch-icon.png'},
+    },
+  ],
 
   url: 'https://yrc-lab.github.io',
   baseUrl: '/lab-hub/',
@@ -119,15 +130,6 @@ const config = {
               {
                 label: 'SOP',
                 to: '/docs/sop',
-              },
-            ],
-          },
-          {
-            title: '社群',
-            items: [
-              {
-                label: 'Discord',
-                href: '#',
               },
             ],
           },
